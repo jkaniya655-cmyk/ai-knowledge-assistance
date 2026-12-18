@@ -1,0 +1,8 @@
+.env
+.streamlit/secrets.toml
+__pycache__/
+*.pyc
+.venv/
+venv/
+uploaded_docs/
+SCREEN RECORDING-AI knowledge assistant.mp4
