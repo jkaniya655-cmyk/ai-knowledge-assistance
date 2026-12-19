@@ -1,4 +1,4 @@
-# Task 6: AI Knowledge Assistant (Integrated Application)
+# project-ai knowledge assistance
 
 One Streamlit application that combines all six internship tasks.
 
